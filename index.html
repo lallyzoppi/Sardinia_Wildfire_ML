@@ -61,7 +61,6 @@ body {
 
 ########################################
 
-
 h2 {
 
 font-size:4rem;
@@ -249,9 +248,8 @@ text-align:center;
 <div class="twelve columns">
 
 
-<h2>
-Sardinia Wildfire Risk Assessment Using Machine Learning
-</h2>
+<h2 style="text-align: center; margin: 0;">Sardinia Wildfire Risk Assessment </h2> 
+<h2 style="text-align: center; margin: 0;"> Using Machine Learning </h2>
 
 <div class="highlight">
 
@@ -300,7 +298,7 @@ associated with increased wildfire risk and generate spatial indicators useful f
 <section class="section">
 
 
-<h4>
+<h4 style="text-align: center;">
 Atmospheric conditions:
 wind variability and wildfire development
 </h4>
@@ -378,7 +376,7 @@ these wind patterns can significantly increase the potential for wildfire develo
 <section class="section">
 
 
-<h4>
+<h4 style="text-align: center;">
 Data sources (ERA5 + FIRMS)
 </h4>
 
@@ -391,7 +389,8 @@ The study integrates three primary data sources.
 
 <li>
 
-<span class="tag">Metereological data - ERA5 Reanalysis</span><br>
+<span class="tag">Metereological data - <a href="https://cds.climate.copernicus.eu/" class="tag">
+    ERA5 Reanalysis </a> </span><br> 
 
 **Source:**
 
@@ -415,7 +414,8 @@ The original ERA5 data are processed and transformed into analysis-ready variabl
 
 <li>
 
-<span class="tag">NASA MODIS FIRMS - Fire Information for Resource Management System </span><br>
+<span class="tag"><a href="https://firms.modaps.eosdis.nasa.gov/" class="tag">
+NASA MODIS FIRMS </a>, - Fire Information for Resource Management System </span><br> 
 
 **Source:** https://firms.modaps.eosdis.nasa.gov/ <br>
 
@@ -436,7 +436,9 @@ of wildfire activity.
 
 <span class="tag">Geospatial data</span><br>
 
-Sardinia geographic boundaries for spatial analysis.
+**Source**: OpenStreetMap contributors. https://www.openstreetmap.org (© OpenStreetMap contributors)
+
+A GeoJSON file containing the geographic boundaries of Sardinia is used to define the study area and support spatial analyses. The dataset is employed to clip meteorological and satellite observations to the region of interest and to enable spatial visualization and geospatial processing.
 
 </li>
 
@@ -450,12 +452,9 @@ Sardinia geographic boundaries for spatial analysis.
 
 <section class="section">
 
-
-<h4>
-Machine Learning approach
+<h4 style="text-align: center;">
+    Machine Learning approach
 </h4>
-
-
 
 <p>
 
@@ -569,7 +568,8 @@ wildfire risk predicted by the machine learning model.
 </p>
 
 
-<h3>Interpretation of the Correlation Matrix</h3>
+<h3 style="text-align: center;">
+Interpretation of the Correlation Matrix</h3>
 
 <p>
 The correlation matrix provides an initial assessment of how the main
@@ -610,7 +610,7 @@ meteorological variables.
 <img src="images/correlation_matrix.png" width="900">
 
 
-<h3>Risk Probability as a Function of Air Temperature</h3>
+<h3style="text-align: center;">
 
 <p>
 While precipitation shows a weaker direct relationship with predicted wildfire risk, 
@@ -659,9 +659,7 @@ than relying on a single meteorological variable.
 <section class="section">
 
 
-<h4>
-Risk maps
-</h4>
+<!-- <h4> Risk maps </h4>  -->
 
 
 
@@ -728,8 +726,8 @@ project repository.
 
 <p>
 
-<a href="#" target="_blank">
-GitHub repository
+<a href="https://github.com/lallyzoppi/Sardinia_Wildfire_ML" target="_blank" rel="noopener noreferrer">
+    GitHub repository
 </a>
 
 </p>
